@@ -67,12 +67,12 @@ const ComputersCanvas = () => {
           fov: isMobile ? 30 : 25,
         }}
         gl={{
-          preserveDrawingBuffer: true,
-          alpha: false,
-          antialias: !isMobile,
-        }}
+  preserveDrawingBuffer: true,
+  alpha: true,
+  antialias: !isMobile,
+}}
       >
-        <color attach="background" args={["#050816"]} />
+        {/* <color attach="background" args={["#050816"]} /> */}
 
         <Suspense fallback={<CanvasLoader />}>
           <OrbitControls
