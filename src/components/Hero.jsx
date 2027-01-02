@@ -6,7 +6,7 @@ import { ComputersCanvas } from "./canvas";
 
 const Hero = () => {
   return (
-    <section className="relative w-full h-screen mx-auto overflow-hidden bg-[#050816]">
+    <section className="relative w-full h-screen mx-auto overflow-hidden">
 
       {/* 3D Computer Canvas */}
       <div className="absolute inset-0 z-0">
